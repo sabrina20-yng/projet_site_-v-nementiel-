@@ -14,15 +14,35 @@ header{
     padding-left: 20px;
     padding-right: 20px;
     font-style: italic;
-    color:darksalmon;
-    
+    color: darksalmon;
+    background-color: beige;
+    font-weight: 200;    
 } 
+
 .bar {
     display: flex;
     gap:25px;
     justify-content: flex-end;
     text-decoration:none ;
+    background-color: beige;
+    color: darksalmon;
     
+}
+.nav {
+    background-color: beige;
+}
+.sm{
+    display: block;
+    text-align: center;
+    
+}
+.text{
+    display: block;
+    justify-content: center;
+    text-align: center;
+}
+.detail{
+    display: flex;
 }
 
 
